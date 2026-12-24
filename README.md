@@ -6,6 +6,10 @@ A small menu bar app that reminds you to blink. A soft strip of color moves acro
 
 [Download Blink for Mac](https://github.com/Arrushh9/Blink/releases/latest/download/Blink-macOS.zip) · [SHA-256 checksum](https://github.com/Arrushh9/Blink/releases/latest/download/SHA256SUMS)
 
+## Watch the 15-second promo
+
+https://github.com/user-attachments/assets/89be8ac0-0309-4d80-abdb-3bde0ac0a6bf
+
 ## Install
 
 Requires macOS 13 or later on Apple silicon or Intel. Open the [latest release](https://github.com/Arrushh9/Blink/releases/latest) and download **Blink-macOS.zip** and **SHA256SUMS** from the same version. In Terminal, from the folder containing both files, verify the archive.
